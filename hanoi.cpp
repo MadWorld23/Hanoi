@@ -38,7 +38,7 @@ void draw(int delayMs) {
     for (int level = n; level >= 1; --level) {
         for (int t = 0; t < 3; ++t) {
             if ((int)towers[t].size() >= level) {
-                int disk = towers[t][towers[t].size() - level];
+                int disk = towers[t][level - 1];
                 std::cout << diskStr(disk, maxWidth) << "  ";
             } else {
                 std::cout << diskStr(0, maxWidth) << "  ";
